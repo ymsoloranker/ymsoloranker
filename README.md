@@ -42,6 +42,6 @@
   <img src="https://www.gitskins.com/api/section/social?username=ymsoloranker&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275998305%3Fu%3D2adfc9ddff2dbc3793797b138d0d477bbfe2afd6%26v%3D4" alt="ymsoloranker social visual" />
 </p>
 
-<a href="https://github.com/ymsoloranker">GitHub</a> · <a href="https://ymsoloranker.is-a.dev/">Website</a>
+<a href="https://github.com/ymsoloranker">GitHub</a> · <a href="https://ymsoloranker.is-a.dev/">my own website</a>
 
-<p align="center"><sub>Hamza · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Hamza · Founder profile 
